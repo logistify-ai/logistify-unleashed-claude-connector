@@ -1,0 +1,6 @@
+title: "Logistify for Unleashed: Claude connector for Unleashed Software"
+description: "Add the Logistify for Unleashed connector to Claude, Claude Desktop and Cowork. Read customers, products, orders and suppliers in Unleashed, and create and push sales orders with your OK."
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+  - jekyll-relative-links
